@@ -20,3 +20,7 @@ Open index.html in a modern browser or serve with `python -m http.server 8000`. 
 
 ## Limitations and provenance
 No WordPress authentication, plugin installation, or live publishing. Preview appearance is illustrative and depends on the destination theme. AI-assisted portfolio demonstration using fictional content, not a client project. Browser testing is pending. Enable GitHub Pages from main / root to publish the static demo.
+
+## Automated checks
+
+Run `node --test tests.mjs` with Node.js 20 or newer. The suite checks source structure, JavaScript syntax, and selected logic or mocked interactions. The assertions were verified against the committed source in a JavaScript harness; the Node CLI and real-browser checks have not been run here. These are not end-to-end tests.
